@@ -1,4 +1,4 @@
-const tasks = [
+export const tasks = [
   { id: 1, title: 'Comprar café', done: false },
   { id: 2, title: 'Llamar al dentista', done: true },
   { id: 3, title: 'Preparar la demo del viernes', done: false },
@@ -6,6 +6,14 @@ const tasks = [
 
 function formatTask({ id, title, done }) {
   return `${id}. ${done ? '[x]' : '[ ]'} ${title}`;
+}
+
+// Elimina la tarea con ese id; devuelve false si no existe.
+export function deleteTask(id) {
+  const index = tasks.findIndex((task) => task.id === id);
+  if (index === -1) return false;
+  tasks.splice(index, 1);
+  return true;
 }
 
 console.log('Mis tareas:');
