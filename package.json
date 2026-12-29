@@ -1,0 +1,11 @@
+{
+  "name": "mis-tareas",
+  "version": "1.0.0",
+  "description": "Lista corta de tareas en memoria",
+  "type": "module",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  }
+}
